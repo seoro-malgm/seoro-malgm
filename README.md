@@ -1,10 +1,6 @@
 # Website
 
-https://www.seoro-malgm.studio/
-
-# Blog
-
-https://www.seoro-malgm.studio/life
+https://seoromalgm.com/
 
 # Contact
-contact@seoro-malgm.studio
+contact@seoromalgm.com
